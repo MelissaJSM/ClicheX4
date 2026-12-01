@@ -47,7 +47,7 @@ def write_boards():
   <section class="edition" style="--tone:#f2b3d5"><span class="english">Japanese edition</span><b>하나코 나나 · 아오쿠모 린</b></section>
   <section class="edition" style="--tone:#b1dbf4"><span class="english">English (US) edition</span><b>텐코 시부키 · 유즈하 리코</b></section>
 </div>"""
-    (OUT / "hero.html").write_text(document("ClichéX4 · Steam 2.0.0", "hero", hero), "utf8")
+    (OUT / "hero.html").write_text(document("ClichéX4 · Steam 2.0.0", "hero", hero + f'<small class="rights">{RIGHTS}</small>'), "utf8")
 
     for key, name, roman, role, edition, accent, halo, weapon, description in CHARS:
         folder = ROOT / "assets/steam" / key
@@ -73,7 +73,7 @@ def write_boards():
   <div class="group portraits">{portraits}</div>
   <div class="group field">{field}</div>
 </div>
-<footer>Steam판 기본형 · 인게임 도트 확대</footer>"""
+<footer>Steam판 기본형 · 인게임 도트 확대<small>{RIGHTS}</small></footer>"""
         (OUT / f"{key}.html").write_text(document(name, "profile", content, f"--accent:{accent}; --halo:{halo}"), "utf8")
 
 
