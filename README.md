@@ -4,12 +4,12 @@
 
 ClichéX4는 록맨 X4에서 스텔라이브의 **텐코 시부키, 유즈하 리코, 하나코 나나, 아오쿠모 린**으로 플레이하는 비공식 팬 모드입니다. Steam 2.0.0에서는 시부키가 버스터를 쏘고, 리코가 레이피어로 찌르고, 나나가 권총 사랑이를 발사하고, 린이 대걸레를 휘두릅니다. 무기마다 동작과 잔상, 효과음을 맞췄습니다.
 
-**[Steam 2.0.0 다운로드](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.0.0/ClicheX4_Steam_v2.0.0.zip)** · **[PS1 패치 다운로드](https://github.com/MelissaJSM/ClicheX4/releases/download/release-2026-11-10/ClicheX4_PS1_20261110.zip)** · [Steam 설치·원본 복원](docs/INSTALL_STEAM.md)
+**[Steam 2.0.0 다운로드](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.0.0/ClicheX4_Steam_v2.0.0.zip)** · [Steam 설치·원본 복원](docs/INSTALL_STEAM.md)
 
 > [!IMPORTANT]
 > **사전 공지: 이 모드 프로젝트는 일부 AI를 사용하였습니다.**
 
-Steam판은 Windows용 **Mega Man X Legacy Collection 1**, PS1판은 **Mega Man X4 미국판** 원본이 필요합니다. 아래 캐릭터 소개 이미지는 Steam 2.0.0을 기준으로 합니다.
+플레이하려면 Steam의 Windows용 **Mega Man X Legacy Collection 1**이 필요합니다.
 
 ## 두 가지 모드
 
@@ -18,26 +18,27 @@ Steam판은 Windows용 **Mega Man X Legacy Collection 1**, PS1판은 **Mega Man 
 | 시부키 / 리코 | **텐코 시부키** | **유즈하 리코** | English (US) edition |
 | 나나 / 린 | **하나코 나나** | **아오쿠모 린** | Japanese edition |
 
-Steam에서는 컬렉션 메뉴에서 X4를 고른 뒤 **Change game edition**으로 두 팀을 바꿉니다. PS1에서는 같은 미국판 원본에서 두 모드를 각각 별도 BIN/CUE로 만듭니다.
+컬렉션 메뉴에서 X4를 고른 뒤 **Change game edition**으로 두 팀을 바꿀 수 있습니다.
 
 ## Steam 2.0.0 트레일러
 
 [![YouTube에서 ClichéX4 Steam 2.0.0 트레일러 재생](https://i.ytimg.com/vi/znXdQtz5e0s/maxresdefault.jpg)](https://youtu.be/znXdQtz5e0s)
 
+**[▶ YouTube에서 트레일러 보기 (56초)](https://youtu.be/znXdQtz5e0s)**
+
 네 멤버의 무기와 공격 효과음이 어떻게 달라졌는지 구버전과 2.0.0의 실제 플레이로 비교해 보세요.
 
 ## 다운로드와 설치
 
-Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 패치입니다. PS1은 2026년 11월 10일 배포본을 받으세요. 아래 ZIP에 설치기와 차이 패치가 함께 들어 있습니다.
+Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 패치입니다.
 
-| 플랫폼 | 받을 파일 | 시작 방법 |
-|---|---|---|
-| Steam 2.0.0 | [`ClicheX4_Steam_v2.0.0.zip`](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.0.0/ClicheX4_Steam_v2.0.0.zip) | 새 폴더에 모두 압축 해제 → `ClicheX4.exe` → 패치 설치 → 모드 실행 |
-| PS1 | [`ClicheX4_PS1_20261110.zip`](https://github.com/MelissaJSM/ClicheX4/releases/download/release-2026-11-10/ClicheX4_PS1_20261110.zip) | 압축 해제 → `ClicheX4_PS1.exe` → 원본 BIN·모드·새 출력 폴더 선택 → 만들어진 CUE를 DuckStation 또는 ePSXe로 열기 |
+1. [Steam 2.0.0 패치 ZIP](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.0.0/ClicheX4_Steam_v2.0.0.zip)을 내려받아 새 폴더에 모두 풉니다.
+2. `ClicheX4.exe`를 열고 게임 폴더를 확인한 뒤 **패치 설치**를 누릅니다.
+3. 같은 실행기에서 **모드 실행**을 눌러 플레이합니다.
 
 **Steam판은 매번 전용 실행기의 ‘모드 실행’을 사용하세요.** Steam에서 바로 시작하면 일부 아머·일러스트·한글·효과음 실행 보정이 빠집니다. RXC1.exe 파일 자체는 변경하지 않습니다.
 
-지원하는 게임 빌드와 원본 해시는 각 설치 안내에서 확인할 수 있습니다. [PS1 설치](docs/INSTALL_PS1.md) · [Steam 설치·복원](docs/INSTALL_STEAM.md) · [Steam 2.0.0 릴리스 노트](https://github.com/MelissaJSM/ClicheX4/releases/tag/v2.0.0)
+지원하는 게임 빌드와 원본 해시는 설치 안내에서 확인할 수 있습니다. [Steam 설치·복원](docs/INSTALL_STEAM.md) · [Steam 2.0.0 릴리스 노트](https://github.com/MelissaJSM/ClicheX4/releases/tag/v2.0.0)
 
 ## 캐릭터 소개
 
@@ -80,22 +81,20 @@ Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 
 
 | 폴더 | 내용 |
 |---|---|
-| [`platforms/ps1`](platforms/ps1) | 원본 보존·해시 검증을 수행하는 PS1 패처와 테스트 |
 | [`platforms/steam`](platforms/steam) | Steam 2.0.0 설치·복원·실행기 소스와 실행 보정 설정 |
 | [`assets/steam`](assets/steam) | Steam 2.0.0 소개에 사용한 교체 자산 |
 | [`assets/showcase`](assets/showcase) | 현재 대표 이미지와 네 캐릭터 소개판, 편집 가능한 HTML |
-| [`assets/characters`](assets/characters) | PS1 배포본에서 추출한 네 캐릭터의 스프라이트·편집용 인덱스 레이어·의상별 일러스트 |
 | [`assets/branding`](assets/branding) | 2026년 11월 10일 공개한 로고와 배너 자료 |
-| [`development`](development) | PS1/Steam 포맷 처리·제작·검증·MIPS/x86 보정의 개발 이력 소스 |
-| [`tools`](tools) | PS1 배포본의 자산 추출 및 소개 이미지 렌더링 도구 |
+| [`development`](development) | 제작 과정에서 사용한 포맷 처리·검증 도구와 실행 보정 이력 |
+| [`tools`](tools) | 현재 소개 이미지의 HTML 생성·렌더링 도구 |
 
 [자산 안내](docs/ASSETS.md) · [빌드와 개발 안내](docs/DEVELOPMENT.md) · [구현 구조](docs/ARCHITECTURE.md) · [수정 경험과 검수 기준](docs/PRODUCTION_NOTES.md)
 
-PS1 자산을 다시 추출할 때는 배포본 BIN의 해시를 사용합니다. Steam 실행기를 빌드할 때는 2.0.0 ZIP에 든 `patches.zip`을 사용합니다. [플랫폼별 빌드와 재현 범위](docs/DEVELOPMENT.md)
+Steam 실행기를 빌드할 때는 2.0.0 ZIP에 든 `patches.zip`을 사용합니다. [빌드와 재현 범위](docs/DEVELOPMENT.md)
 
 ## 버그 제보
 
-[이슈 양식](.github/ISSUE_TEMPLATE/bug_report.md)에 플랫폼, 모드, 배포 버전, 장비/파츠 상태, 재현 동작을 적어주세요. 스크린샷은 도움이 됩니다. 원본 게임·BIOS·개인 저장 데이터는 첨부하지 마세요.
+[이슈 양식](.github/ISSUE_TEMPLATE/bug_report.md)에 게임 판(영문·일문), 캐릭터, 모드 버전, 장비 상태와 재현 동작을 적어주세요. 스크린샷은 도움이 됩니다. 원본 게임 파일이나 개인 저장 데이터는 첨부하지 마세요.
 
 ## 권리 안내
 

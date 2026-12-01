@@ -1,6 +1,5 @@
-"""Render editable Steam showcase HTML and the existing PS1 asset index."""
+"""Render the Steam cover and the four editable character cards."""
 from html import escape
-import json
 from pathlib import Path
 
 from PIL import Image
@@ -77,28 +76,5 @@ def write_boards():
         (OUT / f"{key}.html").write_text(document(name, "profile", content, f"--accent:{accent}; --halo:{halo}"), "utf8")
 
 
-write_boards()
-
-# Asset gallery uses relative files and renders frame origins consistently.
-cards=[]
-for key,ko,*_ in CHARS:
-    m=json.loads((ROOT/'assets/characters'/key/'sprites/manifest.json').read_text('utf8'))
-    groups={}
-    for row in m['frames']:groups.setdefault(row['form'],[]).append(row)
-    sections=[]
-    for form,rows in groups.items():
-        bounds=[Image.open(ROOT/'assets/characters'/key/'sprites'/r['file']).getbbox()for r in rows];bounds=[b for b in bounds if b]
-        x=min(b[0]for b in bounds)-5;y=min(b[1]for b in bounds)-5;w=max(b[2]for b in bounds)-x+5;h=max(b[3]for b in bounds)-y+5
-        ims=''.join(f'<figure><a href="characters/{key}/sprites/{r["file"]}"><svg width="260" height="240" viewBox="{x} {y} {w} {h}" style="image-rendering:pixelated"><image href="characters/{key}/sprites/{r["file"]}" width="384" height="384"/></svg></a><figcaption>{escape(r["file"])} · {escape(r["group"])}</figcaption></figure>'for r in rows)
-        sections.append(f'<details><summary>{form} · {len(rows)}장</summary><div class="grid">{ims}</div></details>')
-    art=[]
-    for p in sorted((ROOT/'assets/characters'/key/'illustrations').rglob('*.png')):
-        rel=p.relative_to(ROOT/'assets').as_posix();art.append(f'<figure><img class="art" loading="lazy" src="{rel}"><figcaption>{escape(p.relative_to(ROOT/"assets/characters"/key/"illustrations").as_posix())}</figcaption></figure>')
-    sections.append('<details><summary>일러스트</summary><div class="grid">'+''.join(art)+'</div></details>')
-    ui=[]
-    for p in sorted((ROOT/'assets/characters'/key/'ui').rglob('*.png')):
-        rel=p.relative_to(ROOT/'assets').as_posix();ui.append(f'<figure><img class="art" loading="lazy" src="{rel}"><figcaption>{escape(p.relative_to(ROOT/"assets/characters"/key/"ui").as_posix())}</figcaption></figure>')
-    sections.append('<details><summary>HUD · 선택/저장 스프라이트</summary><div class="grid">'+''.join(ui)+'</div></details>')
-    cards.append(f'<section id="{key}"><h2>{ko}</h2>'+''.join(sections)+'</section>')
-(ROOT/'assets/index.html').write_text('<!doctype html><html lang="ko"><meta charset="utf-8"><title>ClichéX4 PS1 자산</title><style>body{background:#101b2a;color:#e9f1ff;font:16px "Malgun Gothic",sans-serif;margin:40px}a{color:#a9d1ff}summary{padding:20px;cursor:pointer;background:#1e2e46;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}figure{margin:0;background:#23364d;padding:10px}img{display:block;width:260px;height:240px;object-fit:cover;object-position:41% 41%;image-rendering:pixelated}.art{object-fit:contain;object-position:center}figcaption{font-size:12px;overflow-wrap:anywhere}</style><h1>ClichéX4 · PS1 적용 자산 모음</h1><p>2026년 11월 10일 배포한 PS1 패치의 BIN에서 복원한 정적 자료입니다. 실제 플레이 캡처가 아닙니다. PNG의 원점은 고정되어 있습니다.</p><nav>'+ ' · '.join(f'<a href="#{key}">{ko}</a>'for key,ko,*_ in CHARS)+'</nav>'+''.join(cards)+'<p>'+RIGHTS+'</p></html>','utf8')
-print('Prepared five HTML boards and asset gallery')
+if __name__ == "__main__":
+    write_boards()
