@@ -13,29 +13,18 @@ Steam판은 Windows용 **Mega Man X Legacy Collection 1**, PS1판은 **Mega Man 
 
 ## 두 가지 모드
 
-| 모드 | X → | Zero → | Steam에서 선택할 판 | 영상 |
-|---|---|---|---|---|
-| 시부키 / 리코 | **텐코 시부키** | **유즈하 리코** | English (US) edition | [자세히 보기](https://youtu.be/dZGrPU9fiZg) |
-| 나나 / 린 | **하나코 나나** | **아오쿠모 린** | Japanese edition | [자세히 보기](https://youtu.be/po-LAOYPr8g) |
+| 모드 | X → | Zero → | Steam에서 선택할 판 |
+|---|---|---|---|
+| 시부키 / 리코 | **텐코 시부키** | **유즈하 리코** | English (US) edition |
+| 나나 / 린 | **하나코 나나** | **아오쿠모 린** | Japanese edition |
 
 Steam에서는 컬렉션 메뉴에서 X4를 고른 뒤 **Change game edition**으로 두 팀을 바꿉니다. PS1에서는 같은 미국판 원본에서 두 모드를 각각 별도 BIN/CUE로 만듭니다.
 
-## 영상
+## Steam 2.0.0 트레일러
 
-| [![ClichéX4 트레일러](https://img.youtube.com/vi/vgi5sn53unc/maxresdefault.jpg)](https://youtu.be/vgi5sn53unc) | [![ClichéX4 모드 설명서](https://img.youtube.com/vi/opumPmvSKjs/maxresdefault.jpg)](https://youtu.be/opumPmvSKjs) |
-|:---:|:---:|
-| **[트레일러](https://youtu.be/vgi5sn53unc)** · 1분 | **[모드 설명서](https://youtu.be/opumPmvSKjs)** · 2분 |
+[![YouTube에서 ClichéX4 Steam 2.0.0 트레일러 재생](https://i.ytimg.com/vi/znXdQtz5e0s/maxresdefault.jpg)](https://youtu.be/znXdQtz5e0s)
 
-처음 보신다면 트레일러와 모드 설명서부터 보시면 됩니다. 그림을 누르면 영상이 열립니다.
-
-| 영상 | 길이 | 링크 |
-|---|---|---|
-| 시부키 / 리코 모드 자세히 보기 | 6분 | <https://youtu.be/dZGrPU9fiZg> |
-| 나나 / 린 모드 자세히 보기 | 6분 | <https://youtu.be/po-LAOYPr8g> |
-| 시부키 모드 전체 플레이 | 1시간 26분 | <https://youtu.be/3UOgYq0RnL8> |
-| 리코 모드 전체 플레이 | 1시간 15분 | <https://youtu.be/pEYIGqY1j34> |
-| 나나 모드 전체 플레이 | 1시간 26분 | <https://youtu.be/YyDA0AfchPU> |
-| 린 모드 전체 플레이 | 1시간 17분 | <https://youtu.be/cAJYBgYdII0> |
+네 멤버의 무기와 공격 효과음이 어떻게 달라졌는지 구버전과 2.0.0의 실제 플레이로 비교해 보세요.
 
 ## 다운로드와 설치
 
@@ -58,15 +47,11 @@ Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 
 
 라벤더색 머리카락에 감싸인 두 귀와 오드아이, 커다란 꼬리가 특징입니다. 평소에는 손이 보이고 사격할 때 팔이 버스터로 바뀝니다. 포스아머 파츠를 얻을 때마다 한복 차림이 갖춰지고, 얼티밋 캡슐에서는 재킷을 벗어 수영복 차림이 됩니다.
 
-영상: [시부키 / 리코 모드 자세히 보기](https://youtu.be/dZGrPU9fiZg) · [시부키 모드 전체 플레이](https://youtu.be/3UOgYq0RnL8)
-
 ### 유즈하 리코 · Zero 교체
 
 ![유즈하 리코 소개](assets/showcase/riko.png)
 
 짧은 연두색 양갈래 중 한쪽에 은색 이중 고리를 달았습니다. 평소에는 레이피어를 넣어 두고, 첫 타에 가느다란 칼날을 곧게 뻗습니다. 낙봉파를 쓰면 민트색 검광이 아홉 갈래로 퍼집니다. 블랙 리코는 안감이 흰 검은 외투를 입습니다.
-
-영상: [시부키 / 리코 모드 자세히 보기](https://youtu.be/dZGrPU9fiZg) · [리코 모드 전체 플레이](https://youtu.be/pEYIGqY1j34)
 
 ### 하나코 나나 · X 교체
 
@@ -74,15 +59,11 @@ Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 
 
 베레모를 쓴 나나는 한 손에 쥔 권총 **사랑이**로 싸웁니다. 기본탄에서 1단 차지, 풀차지로 갈수록 총구 섬광과 탄환, 발사음이 달라집니다. 포스아머는 파츠별 한복으로, 얼티밋은 캡슐 획득 전후에 따라 재킷과 수영복으로 표현했습니다. 긴 양갈래와 토끼 장식을 한 얼티밋 나나는 전용 탄환과 발사음을 씁니다.
 
-영상: [나나 / 린 모드 자세히 보기](https://youtu.be/po-LAOYPr8g) · [나나 모드 전체 플레이](https://youtu.be/YyDA0AfchPU)
-
 ### 아오쿠모 린 · Zero 교체
 
 ![아오쿠모 린 소개](assets/showcase/rin.png)
 
 은색 머리를 한쪽으로 묶은 메이드입니다. 양손으로 대걸레를 휘두르면 솔 끝을 따라 푸른 잔상이 그려지고, 낙봉파에서는 물방울을 동반한 푸른 물결이 아홉 갈래로 퍼집니다. 제로의 블랙 강화에 해당하는 **아카쿠모 린**은 붉은 의상을 입습니다.
-
-영상: [나나 / 린 모드 자세히 보기](https://youtu.be/po-LAOYPr8g) · [린 모드 전체 플레이](https://youtu.be/cAJYBgYdII0)
 
 대표 이미지와 네 캐릭터 소개판에는 Steam판의 로고와 교체 일러스트를 담았습니다.
 
