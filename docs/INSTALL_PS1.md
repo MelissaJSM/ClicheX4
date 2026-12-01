@@ -10,7 +10,7 @@
 
 ## 사용 순서
 
-1. Releases의 `ClicheX4_PS1_20261110.zip`을 새 폴더에 모두 풉니다.
+1. [PS1용 패치 ZIP](https://github.com/MelissaJSM/ClicheX4/releases/download/release-2026-11-10/ClicheX4_PS1_20261110.zip)을 받아 새 폴더에 모두 풉니다.
 2. `ClicheX4_PS1.exe`를 실행합니다. Windows용이며 Python 설치는 필요 없습니다.
 3. 모드와 **원본 BIN**을 선택하고, 출력 상위 폴더를 지정합니다.
 4. 검사 후 새 BIN/CUE 만들기를 누릅니다. 상위 폴더 아래 `shibuki_riko` 또는 `rin_nana`라는 새 폴더가 만들어집니다. 같은 이름의 폴더가 있으면 덮어쓰지 않고 중단합니다.

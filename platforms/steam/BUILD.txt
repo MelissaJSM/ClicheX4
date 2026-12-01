@@ -1,0 +1,6 @@
+검토용 소스: 별도 폴더에 압축 해제한 뒤 Python 3.13 x64 환경에서 실행합니다.
+pip install pyinstaller==6.22.3 pyinstaller-hooks-contrib==2026.9
+pyinstaller --windowed --onedir --name ClicheX4 --add-data "runtime_specs;runtime_specs" --hidden-import scripts.steam_title_position --hidden-import scripts.steam_portrait_routes --hidden-import scripts.steam_dialogue_outfits --hidden-import scripts.steam_ultimate_player --hidden-import scripts.steam_menu_outfits --hidden-import scripts.steam_audio_runtime --hidden-import scripts.steam_effect_colors main.py
+배포본 patches.zip을 만들어진 ClicheX4.exe 옆에 놓습니다.
+차이 패치의 해시가 release_config.py의 값과 일치해야 합니다.
+원본 게임과 패치 그래픽 제작 자료는 이 검토용 소스에 포함하지 않습니다.

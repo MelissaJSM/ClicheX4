@@ -209,7 +209,8 @@ class Package:
                 if check['original'] == check['total']:
                     return {'action': 'restore', 'changed': 0, 'already_original': True}
                 raise ValueError('이 설치 도구의 원본 백업이 없습니다. 기존 개발용 복원 도구를 사용해 주세요.')
-            if not restore and check['installed'] == check['total']:
+            current = previous and previous['release'] == self.manifest['release'] and previous.get('phase') == 'installed'
+            if not restore and check['installed'] == check['total'] and (not previous or current):
                 return {'action': 'install', 'changed': 0, 'already_installed': True}
             required = sum(r['size'] + r['source_size'] for r in self.rows) * 2
             if shutil.disk_usage(root).free < required:
@@ -243,7 +244,9 @@ class Package:
                      'phase': 'restoring' if restore else 'installing', 'transaction': txn_rel,
                      'created': time.strftime('%Y-%m-%dT%H:%M:%S')}
             if previous:
-                previous_release = previous.get('upgrade_source_release', previous['release'])
+                previous_release = previous['release']
+                if previous_release == self.manifest['release'] and previous.get('phase') == 'installing':
+                    previous_release = previous.get('upgrade_source_release', previous_release)
                 if previous_release in self.manifest.get('upgrade_from', []):
                     state['upgrade_source_release'] = previous_release
             atomic_write(state_path, json_bytes(state))
@@ -288,5 +291,9 @@ class Package:
             field = 'original' if restore else 'installed'
             if result[field] != result['total']:
                 raise ValueError('최종 파일 검증 실패')
+            if restore:
+                # Older launchers reject newer active records, even on a pristine game.
+                # Retire this record only after every original file has been verified.
+                os.replace(state_path, txn / 'restore-receipt.json')
             return {'action': 'restore' if restore else 'install', 'changed': len(planned),
                     'verified': result['total'], 'save_files_written': False, 'exe_written': False}

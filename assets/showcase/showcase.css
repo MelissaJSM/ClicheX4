@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1600px; height: 1000px; overflow: hidden; }
+body {
+  font-family: "Malgun Gothic", "Segoe UI", sans-serif;
+  background: #111a36; color: #fafaff;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, p, figure { margin: 0; }
+.english { font-family: "Segoe UI", Arial, sans-serif; }
+.hero {
+  background: radial-gradient(ellipse at 33% 48%, #34204c 0%, transparent 54%),
+              radial-gradient(ellipse at 84% 36%, #183049 0%, transparent 57%), #111329;
+}
+.hero header, .profile header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin: 39px 64px 0; padding-bottom: 19px; border-bottom: 2px solid #ffffff39;
+  font-size: 22px; font-weight: 650; letter-spacing: 1px;
+}
+.hero header strong, .profile header strong { color: #a2c1ff; font-size: 24px; }
+.hero .brand { position: absolute; top: 104px; left: 94px; width: 770px; height: 254px; object-fit: contain; }
+.hero .intro { position: absolute; top: 163px; right: 80px; text-align: right; }
+.hero h1 { font-size: 46px; letter-spacing: -2px; }
+.hero .intro p { font-size: 24px; margin-top: 12px; color: #c4cde4; }
+.cast { position: absolute; top: 335px; left: 0; width: 1600px; height: auto; display: block; }
+.editions {
+  position: absolute; inset: auto 64px 43px; display: grid; grid-template-columns: 1fr 1fr; gap: 68px;
+}
+.edition { border-top: 2px solid var(--tone); padding: 14px 0 0; display: flex; align-items: center; gap: 25px; }
+.edition span { font-size: 20px; color: var(--tone); font-weight: 650; }
+.edition b { font-size: 29px; letter-spacing: -1px; }
+.profile {
+  background: radial-gradient(ellipse at 14% 51%, var(--halo), transparent 58%), #11172c;
+}
+.profile header { color: #cfdbef; position: relative; z-index: 3; }
+.profile header strong { color: var(--accent); }
+.profile .name { position: absolute; top: 97px; left: 64px; }
+.profile h1 { font-size: 80px; letter-spacing: -5px; line-height: 1.25; }
+.profile .roman { color: var(--accent); font-weight: 700; font-size: 23px; letter-spacing: 4px; }
+.profile .entry { position: absolute; top: 111px; left: 850px; right: 55px; }
+.profile .entry h2 { color: var(--accent); font-size: 32px; line-height: 1.4; }
+.profile .entry p { margin-top: 6px; font-size: 23px; line-height: 1.45; color: #d9e3f2; word-break: keep-all; }
+.main-art { position: absolute; left: 12px; top: 237px; width: 816px; height: 716px; object-fit: contain; object-position: center bottom; }
+.art-caption { position: absolute; left: 64px; bottom: 15px; color: #d6dced; font-size: 19px; }
+.specimens { position: absolute; top: 249px; left: 850px; right: 59px; }
+.specimens .group { display: grid; gap: 20px; }
+.specimens .portraits { grid-template-columns: 1fr 1fr; }
+.specimens .field { grid-template-columns: 1fr 1fr 1fr; margin-top: 44px; }
+.specimens figure { min-width: 0; }
+.specimens .stage {
+  background: linear-gradient(145deg, #233048, #1a253a);
+  display: flex; align-items: flex-end; justify-content: center; overflow: hidden;
+  border-top: 3px solid var(--accent);
+}
+.specimens .portraits .stage { height: 259px; align-items: center; }
+.specimens .field .stage { height: 228px; padding-bottom: 15px; }
+.specimens img { image-rendering: pixelated; display: block; max-width: 100%; }
+.specimens figcaption { padding-top: 11px; color: #eaf0f8; font-size: 24px; font-weight: 600; letter-spacing: -0.7px; }
+.specimens .selection { width: 288px; }
+.specimens .dialogue { width: 224px; }
+.specimens .hq { height: 188px; }
+.profile footer { position: absolute; left: 850px; right: 59px; bottom: 25px; border-top: 1px solid #ffffff35; padding-top: 13px; font-size: 18px; color: #b0bdd5; }

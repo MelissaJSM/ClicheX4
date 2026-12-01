@@ -27,3 +27,30 @@ PyInstaller 6.22.3 (PyInstaller Development Team)
 사용된 글꼴 파일이나 음성 생성 모델 자체도 포함하지 않습니다.
 이 안내가 게임/캐릭터에 대한 재배포 권한을 부여하는 것은 아닙니다.
 
+전투 효과음
+
+리코의 레이피어 소리에는 아래 두 녹음에서 짧은 구간을 발췌해 사용했습니다.
+재생 속도, 음역대와 음량의 변화를 조절한 뒤 두 소리를 섞었습니다.
+
+  Knife sharpening slice 2 — The Berklee College of Music (게시자 qubodup)
+  Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+  https://opengameart.org/content/knife-sharpening-slice-2
+  https://creativecommons.org/licenses/by/3.0/
+
+  Dagger stab — SpritePilot, CC0
+  https://spritepilot.com/free-game-assets/sound-effects/combat
+
+린의 대걸레를 휘두르는 소리에는 바람 소리와 충격음의 일부를 편집해 섞었습니다.
+
+  Swishes Sound Pack — artisticdude, CC0
+  https://opengameart.org/content/swishes-sound-pack
+  Impact Sounds — Kenney, CC0
+  https://kenney.nl/assets/impact-sounds
+
+나나의 사랑이 발사음에는 아래 녹음의 발사음과 반사음을 편집해 사용했습니다.
+
+  The Free Firearm Sound Library — Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney, CC0
+  https://opengameart.org/content/the-free-firearm-sound-library
+
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/

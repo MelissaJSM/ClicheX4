@@ -32,7 +32,7 @@ python -m venv .venv
 
 ## Steam 실행기
 
-`platforms/steam`은 실제 v1.0.3 설치기의 검토 가능한 소스입니다. Releases에 있는 같은 버전의 `patches.zip`을 이 폴더에 놓아 사용합니다. `release_config.py`의 패치 해시를 임의로 바꾸지 마세요.
+`platforms/steam`은 Steam 2.0.0 설치기의 소스입니다. [Steam 2.0.0 릴리스](https://github.com/MelissaJSM/ClicheX4/releases/tag/v2.0.0)의 배포 ZIP 안에서 `patches.zip`을 꺼내 이 폴더에 놓습니다. 실행기는 `release_config.py`에 기록된 해시로 이 패치를 확인합니다.
 
 ```powershell
 cd platforms/steam
@@ -42,7 +42,7 @@ python -m PyInstaller --noconfirm ClicheX4.spec
 
 PyInstaller 빌드 결과의 실행 파일과 `_internal` 폴더 옆에 해당 `patches.zip`을 둡니다. `runtime_specs/`는 빌드 설정에 포함됩니다. 검증 환경은 Python 3.13.14, PyInstaller 6.22.3입니다. 실행기 로직은 Python 표준 라이브러리와 Tkinter를 사용합니다.
 
-## 최신 자산 다시 추출
+## PS1 배포본의 자산 다시 추출
 
 필요 패키지는 `requirements-assets.txt`를 참고하세요. Windows의 맑은 고딕을 개발 미리보기에 사용하며 글꼴 파일은 배포하지 않습니다.
 
@@ -53,7 +53,9 @@ python tools/export_ui.py --br "shibuki_riko.bin" --rn "rin_nana.bin" --out "ass
 
 세 BIN은 `release-manifest.json`의 해시와 일치해야 합니다. 원본은 원작과 동일한 그림을 제외하는 비교용이며 입력 전용입니다. 일시정지 그림은 Unicorn에서 최종 MIPS 렌더러를 실행해 얻습니다. 이는 실제 플레이 검증과 구별됩니다. 출력은 새 작업 폴더를 권장합니다.
 
-`tools/build_showcase.py`는 공개 자산에서 HTML 소개판과 모음집을 만듭니다. `tools/render_showcase.py`는 설치된 Chrome/Edge를 지정해 1600×1000 PNG로 출력합니다. 이미지 생성 모델이나 API 키는 필요 없습니다. 그림 자체를 다시 그리지 않고 문서 레이아웃만 구성합니다.
+## README 소개 이미지
+
+`assets/showcase`에서 대표 이미지와 캐릭터별 HTML을 열어 볼 수 있습니다. `tools/build_showcase.py`로 소개판 HTML을 만들고, `tools/render_showcase.py --browser`에 설치된 Chrome 또는 Edge 실행 파일 경로를 넘기면 README용 PNG를 출력합니다. 소개판에 배치한 현재 그림은 [Steam 자산](../assets/steam)에 있습니다.
 
 ## 코드 위치
 

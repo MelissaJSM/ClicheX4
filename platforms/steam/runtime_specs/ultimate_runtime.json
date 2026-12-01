@@ -1,7 +1,7 @@
 {
   "installed_requirements": {
-    "nativeDX10/X4/romPC/pl02.arc": "8d85e192cf5d42c4a26dfbf7fa04af3e15baa8e1a2eb3c0f41c9cdb086a0d709",
-    "nativeDX10/X4/romPC/pl02_eng.arc": "538cfffe050f37b4d56a5c6ece6ff4d9ba148f5b52a10905dca763e942475800"
+    "nativeDX10/X4/romPC/pl02.arc": "eb0f1444b847f4a826a2b415df1193d0606dc51c2fae05e80f00ea77f327bf35",
+    "nativeDX10/X4/romPC/pl02_eng.arc": "a05524d2caa2b8b85ebfb7f6e58c2821d9c1e17cfbd2dec478f58499c0e47158"
   },
   "build_manifest": "pause_builds.json"
 }

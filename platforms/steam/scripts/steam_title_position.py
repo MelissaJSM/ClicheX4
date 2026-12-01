@@ -1,4 +1,4 @@
-"""Align the JP title's settled and fade positions in a normally launched game.
+"""Align older JP title assets in a normally launched game.
 
 The on-disk executable must be original. A game UI field and one branch selecting
 the fade X coordinate are adjusted. Steam startup/authentication code is untouched.
@@ -26,6 +26,24 @@ FADE_START=0xa62c0f
 FADE_BRANCH=0xa62c12
 FADE_ORIGINAL=bytes.fromhex('83f80175046a78eb056890000000')
 FADE_ALIGNED=bytes.fromhex('83f801eb046a78eb056890000000')
+
+
+def title_position_in_art(game_dir):
+    try:
+        from release_config import NATIVE_JP_TITLE
+    except ImportError:
+        # Local development runs can target either generation of title artwork.
+        path = game_dir / 'nativeDX10/X4/romPC/st0e_00.arc'
+        if not path.is_file():
+            return False
+        from src.steam_arc import SteamArc
+        # The logo's own layout identifies the centered title even when its
+        # independent character-background layers are replaced.
+        layouts = [entry.payload for entry in SteamArc(path.read_bytes()).entries
+                   if entry.payload.startswith(b'PAT\0')]
+        return len(layouts) == 1 and hashlib.sha256(layouts[0]).hexdigest() == (
+            '2ff050c3fa36a57d743b10e1793ed63a6a88278411fb210fa378e9328dc3dee2')
+    return NATIVE_JP_TITLE
 
 
 def loading_patches(original,check_installed=True):
@@ -92,6 +110,7 @@ def dialogue_patches():
 def apply(restore=False):
     original=EXE.read_bytes()
     if hashlib.sha256(original).hexdigest()!=ORIGINAL_SHA256:raise ValueError('Original executable required')
+    native_title = title_position_in_art(EXE.parent)
     extra_patches=loading_patches(original)
     glyph_patches=dialogue_patches()
     _,(_,pid,title)=game_window()
@@ -134,6 +153,11 @@ def apply(restore=False):
         if fade_before not in (FADE_ORIGINAL,FADE_ALIGNED):raise ValueError('Unexpected native title fade position code')
         fade_target=FADE_ORIGINAL if restore else FADE_ALIGNED
         planned=[(ADDRESS,before[:2],target,False),(FADE_BRANCH,fade_before[3:4],fade_target[3:4],True)]
+        if native_title:
+            if before != expected or fade_before != FADE_ORIGINAL:
+                raise ValueError('새 일본판 타이틀은 기본 위치에서 게임을 시작해야 합니다.')
+            planned = []
+            target, fade_target = before[:2], fade_before
         for name,address,old,new in extra_patches:
             current=read(address,len(old))
             if current not in (old,new):raise ValueError('Unexpected loading runtime data: '+name)
@@ -157,8 +181,9 @@ def apply(restore=False):
     if hashlib.sha256(EXE.read_bytes()).hexdigest()!=ORIGINAL_SHA256:raise ValueError('Executable changed externally')
     return {'pid':pid,'address':hex(ADDRESS),'before_x':struct.unpack_from('<h',before)[0],
             'after_x':struct.unpack_from('<h',after)[0],'changed':changed,'other_title_fields_preserved':True,
-            'executable_original_hash_verified':True,'game_rendering_code_changed':not restore,
-            'steam_startup_or_authentication_code_changed':False,'fade_x':120 if restore else 144,
+            'executable_original_hash_verified':True,'game_rendering_code_changed':not restore and not native_title,
+            'steam_startup_or_authentication_code_changed':False,'fade_x':120 if restore or native_title else 144,
+            'native_title_layout':native_title,
             'fade_branch_address':hex(FADE_BRANCH),
             'loading_data_patches':[name for name,_,_,_ in extra_patches],
             'dialogue_code_patches':[name for name,_,_,_ in glyph_patches],
