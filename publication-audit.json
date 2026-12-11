@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-11",
   "scope": "Steam launcher source, Steam showcase assets, and preserved development source inventory in the public checkout",
-  "steam_version": "2.0.0",
+  "steam_version": "2.1.0",
   "passed": true,
   "launcher_python_sources_parsed": 21,
   "runtime_spec_json_files_parsed": 14,
@@ -10,11 +10,14 @@
     "steam_patches_sha256"
   ],
   "configured_runtime_modules_found": 6,
-  "steam_asset_pngs_verified": 30,
+  "steam_asset_pngs_verified": 82,
   "showcase_html_files_checked": 5,
   "showcase_local_links_checked": 31,
   "showcase_pngs_verified_at_1600x1000": 5,
   "source_inventory": "docs/source-inventory.json",
   "copyright_notice": "NOTICE.md",
-  "development_inventory_file_hashes_verified_in_checkout": 4695
+  "development_inventory_file_hashes_verified_in_checkout": 4705,
+  "signature_effect_sheets": 32,
+  "shibuki_projectile_sheets": 19,
+  "delivery_managed_files_verified": 237
 }

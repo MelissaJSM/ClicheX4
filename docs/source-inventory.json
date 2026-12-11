@@ -636,6 +636,11 @@
       "local_path_redacted": false
     },
     {
+      "path": "development/scripts/build_steam_signature_trial.py",
+      "sha256": "41bbfe47ae40b8bc69e3f7932eed8838e1520d76c082ec7726c5f6a14debd3c9",
+      "local_path_redacted": false
+    },
+    {
       "path": "development/scripts/build_steam_stage_completion.py",
       "sha256": "91fc8c34e8c94352b8dd08b8242c84649815b6877c0e4e009926b322ffe4b80d",
       "local_path_redacted": false
@@ -1598,6 +1603,11 @@
     {
       "path": "development/scripts/pack_riko_voice.py",
       "sha256": "364028e2b954a13472c9cd54e1fd27109b8bd0df19100eb6f2d83b3ce6ea90a8",
+      "local_path_redacted": false
+    },
+    {
+      "path": "development/scripts/package_steam_foxfire.py",
+      "sha256": "8b84a8b9aed3d38ca7ed094a4642e365f438c591acea98c4c0d091a56c1790b4",
       "local_path_redacted": false
     },
     {
@@ -2816,6 +2826,21 @@
       "local_path_redacted": false
     },
     {
+      "path": "development/scripts/review_steam_shibuki_foxfire.py",
+      "sha256": "a12adb5b957e1a6f8d1b4c19ddbc47cc5ae105f7228ce214756bf3433e98d145",
+      "local_path_redacted": false
+    },
+    {
+      "path": "development/scripts/review_steam_signature_effects.html",
+      "sha256": "4798a0f71b21c976b85aab126cc9d45de815c129dced6707061608dba2d6eab0",
+      "local_path_redacted": false
+    },
+    {
+      "path": "development/scripts/review_steam_signature_effects.py",
+      "sha256": "4d91ca01f2f90f8b4e2637bae96b0b73fa772d1a894069a7cc9035808b35e68c",
+      "local_path_redacted": false
+    },
+    {
       "path": "development/scripts/riko_master_sheet.py",
       "sha256": "72540d9e1c8173d47e457aa621e0b95fd5f2666e606902238cea824404ebd4ed",
       "local_path_redacted": false
@@ -2871,6 +2896,21 @@
       "local_path_redacted": false
     },
     {
+      "path": "development/scripts/stage_steam_sarang_arm_projectiles.py",
+      "sha256": "fa975875fd198d3bfc87f837ba55f2d142d43b732b723958e54f9ae5115294d6",
+      "local_path_redacted": false
+    },
+    {
+      "path": "development/scripts/stage_steam_shibuki_foxfire.py",
+      "sha256": "91d1d79ea313ea91472d9bcc86845351c4667ebb04956009ce7f29799de2e4f7",
+      "local_path_redacted": false
+    },
+    {
+      "path": "development/scripts/stage_steam_signature_effects.py",
+      "sha256": "510c609d5e57ec1a9e885942546ecc93181cb32f12017343f1ad70065a34cc8d",
+      "local_path_redacted": false
+    },
+    {
       "path": "development/scripts/start_riko_voice_studio.py",
       "sha256": "162e84e3a1e03ae4d0124f3e76ac895522391dcef231abd0cf308a8e063d171c",
       "local_path_redacted": false
@@ -2913,6 +2953,16 @@
     {
       "path": "development/scripts/steam_runtime.py",
       "sha256": "26a0049348d2ea4a6e1d379458a5a31bca838c89e78581bd36f6dc6d33598b21",
+      "local_path_redacted": false
+    },
+    {
+      "path": "development/scripts/steam_shibuki_foxfire.py",
+      "sha256": "d8ebbc0dacf6a67648fc321cc78a9b46ffaaafa00ddc99295e0f1c5e487a32e9",
+      "local_path_redacted": false
+    },
+    {
+      "path": "development/scripts/steam_signature_effect_art.py",
+      "sha256": "7d8340c8900246368fdb6a023d4bb393ffee7b93a37f5d0b7dbf7bbaf58aee89",
       "local_path_redacted": false
     },
     {

@@ -1,0 +1,805 @@
+{
+  "signature": {
+    "cell": [
+      164,
+      145
+    ],
+    "columns": 8,
+    "sheets": {
+      "charge-and-melee/nana-charge.png": {
+        "label": "차지",
+        "ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "charge-and-melee/nana_ultimate-charge.png": {
+        "label": "차지",
+        "ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "charge-and-melee/riko-100.png": {
+        "label": "공원무 회전 공격",
+        "ticks": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "charge-and-melee/riko-101.png": {
+        "label": "용염인 상승",
+        "ticks": [
+          2,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "charge-and-melee/riko-102.png": {
+        "label": "용염인 후속",
+        "ticks": [
+          3,
+          3,
+          4
+        ]
+      },
+      "charge-and-melee/riko-104.png": {
+        "label": "질풍아",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/riko-88.png": {
+        "label": "지상 1타",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/riko-89.png": {
+        "label": "지상 2타",
+        "ticks": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/riko-90.png": {
+        "label": "지상 3타",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          4,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/riko-91.png": {
+        "label": "공중 공격",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4
+        ]
+      },
+      "charge-and-melee/riko-92.png": {
+        "label": "공중 공격 착지",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4
+        ]
+      },
+      "charge-and-melee/riko-93.png": {
+        "label": "사다리 공격",
+        "ticks": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          4
+        ]
+      },
+      "charge-and-melee/riko-94.png": {
+        "label": "벽 공격",
+        "ticks": [
+          4,
+          1,
+          1,
+          2,
+          2,
+          3,
+          4,
+          3,
+          2,
+          3,
+          4
+        ]
+      },
+      "charge-and-melee/riko-95.png": {
+        "label": "뇌신격",
+        "ticks": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/riko-96.png": {
+        "label": "뇌신격 연계",
+        "ticks": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/riko-97.png": {
+        "label": "빙열참 하강",
+        "ticks": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "charge-and-melee/rin-100.png": {
+        "label": "공원무 회전 공격",
+        "ticks": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "charge-and-melee/rin-101.png": {
+        "label": "용염인 상승",
+        "ticks": [
+          2,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "charge-and-melee/rin-102.png": {
+        "label": "용염인 후속",
+        "ticks": [
+          3,
+          3,
+          4
+        ]
+      },
+      "charge-and-melee/rin-104.png": {
+        "label": "질풍아",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/rin-88.png": {
+        "label": "지상 1타",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/rin-89.png": {
+        "label": "지상 2타",
+        "ticks": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/rin-90.png": {
+        "label": "지상 3타",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3,
+          4,
+          6,
+          4,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/rin-91.png": {
+        "label": "공중 공격",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4
+        ]
+      },
+      "charge-and-melee/rin-92.png": {
+        "label": "공중 공격 착지",
+        "ticks": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          4
+        ]
+      },
+      "charge-and-melee/rin-93.png": {
+        "label": "사다리 공격",
+        "ticks": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          4
+        ]
+      },
+      "charge-and-melee/rin-94.png": {
+        "label": "벽 공격",
+        "ticks": [
+          4,
+          1,
+          1,
+          2,
+          2,
+          3,
+          4,
+          3,
+          2,
+          3,
+          4
+        ]
+      },
+      "charge-and-melee/rin-95.png": {
+        "label": "뇌신격",
+        "ticks": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/rin-96.png": {
+        "label": "뇌신격 연계",
+        "ticks": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          4,
+          2,
+          2,
+          4,
+          6,
+          4
+        ]
+      },
+      "charge-and-melee/rin-97.png": {
+        "label": "빙열참 하강",
+        "ticks": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "charge-and-melee/shibuki-charge.png": {
+        "label": "차지",
+        "ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "charge-and-melee/shibuki_ultimate-charge.png": {
+        "label": "차지",
+        "ticks": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    }
+  },
+  "buster": {
+    "cell": [
+      106,
+      84
+    ],
+    "origin": [
+      50,
+      42
+    ],
+    "sheets": {
+      "buster/basic-normal.png": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "buster/basic_flash-normal.png": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "buster/fade-normal.png": [
+        24,
+        25,
+        26
+      ],
+      "buster/field-normal.png": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "buster/first-normal.png": [
+        123,
+        124,
+        125,
+        126
+      ],
+      "buster/first_flash-normal.png": [
+        119,
+        120,
+        121,
+        122
+      ],
+      "buster/full-normal.png": [
+        38,
+        40,
+        41
+      ],
+      "buster/full_flash-normal.png": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        39
+      ],
+      "buster/plasma-normal.png": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "buster/stock-normal.png": [
+        119,
+        120,
+        121,
+        122
+      ],
+      "buster/stock_flash-normal.png": [
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "buster/basic-ultimate.png": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "buster/basic_flash-ultimate.png": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "buster/fade-ultimate.png": [
+        24,
+        25,
+        26
+      ],
+      "buster/field-ultimate.png": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "buster/first-ultimate.png": [
+        123,
+        124,
+        125,
+        126
+      ],
+      "buster/first_flash-ultimate.png": [
+        119,
+        120,
+        121,
+        122
+      ],
+      "buster/full_flash-ultimate.png": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        39
+      ],
+      "buster/plasma-ultimate.png": [
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  }
+}

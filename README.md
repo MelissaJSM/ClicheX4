@@ -2,9 +2,9 @@
 
 ![ClichéX4 대표 이미지](assets/showcase/hero.png)
 
-ClichéX4는 록맨 X4에서 스텔라이브의 **텐코 시부키, 유즈하 리코, 하나코 나나, 아오쿠모 린**으로 플레이하는 비공식 팬 모드입니다. Steam 2.0.0에서는 시부키가 버스터를 쏘고, 리코가 레이피어로 찌르고, 나나가 권총 사랑이를 발사하고, 린이 대걸레를 휘두릅니다. 무기마다 동작과 잔상, 효과음을 맞췄습니다.
+ClichéX4는 록맨 X4에서 스텔라이브의 **텐코 시부키, 유즈하 리코, 하나코 나나, 아오쿠모 린**으로 플레이하는 비공식 팬 모드입니다. Steam판에서는 시부키가 버스터를 쏘고, 리코가 레이피어로 찌르고, 나나가 권총 사랑이를 발사하고, 린이 대걸레를 휘두릅니다. 무기마다 동작과 잔상, 효과음을 맞췄습니다.
 
-**[Steam 2.0.0 다운로드](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.0.0/ClicheX4_Steam_v2.0.0.zip)** · [Steam 설치·원본 복원](docs/INSTALL_STEAM.md)
+**[Steam 2.1.0 다운로드](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.1.0/ClicheX4_Steam_v2.1.0.zip)** · [Steam 설치·원본 복원](docs/INSTALL_STEAM.md)
 
 > [!IMPORTANT]
 > **사전 공지: 이 모드 프로젝트는 일부 AI를 사용하였습니다.**
@@ -20,6 +20,16 @@ ClichéX4는 록맨 X4에서 스텔라이브의 **텐코 시부키, 유즈하 �
 
 컬렉션 메뉴에서 X4를 고른 뒤 **Change game edition**으로 두 팀을 바꿀 수 있습니다.
 
+## Steam 2.1.0의 전투 이펙트
+
+- **시부키**의 버스터에서 푸른 여우불이 날아갑니다. 스톡 암은 금빛 부적을 연사하고, 플라즈마 암은 적중 지점에 회전하는 여우불을 남깁니다. 얼티밋에서는 탄심이 금빛으로 바뀝니다.
+- **나나**가 사랑이를 차지하면 분홍 하트가 조준선 주위로 모입니다.
+- **리코와 린**의 기본 공격과 기술 14개 동작에 전용 궤적이 들어갑니다. 리코의 민트색 검광은 레이피어 끝을 따라가고, 린의 푸른 물결은 대걸레 솔 끝에서 물방울로 갈라집니다.
+
+![시부키의 기본탄부터 얼티밋 플라즈마탄까지](assets/steam/combat-effects/shibuki-shots.png)
+
+[네 캐릭터의 차지·공격 움짤과 도트 시트 보기](assets/steam/combat-effects)
+
 ## Steam 2.0.0 트레일러
 
 [![YouTube에서 ClichéX4 Steam 2.0.0 트레일러 재생](https://i.ytimg.com/vi/znXdQtz5e0s/maxresdefault.jpg)](https://youtu.be/znXdQtz5e0s)
@@ -30,15 +40,15 @@ ClichéX4는 록맨 X4에서 스텔라이브의 **텐코 시부키, 유즈하 �
 
 ## 다운로드와 설치
 
-Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 패치입니다.
+Steam 2.1.0은 누적 패치입니다. 처음 설치하거나 기존 2.0.0에서 업데이트할 때 같은 ZIP을 사용합니다.
 
-1. [Steam 2.0.0 패치 ZIP](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.0.0/ClicheX4_Steam_v2.0.0.zip)을 내려받아 새 폴더에 모두 풉니다.
+1. [Steam 2.1.0 패치 ZIP](https://github.com/MelissaJSM/ClicheX4/releases/download/v2.1.0/ClicheX4_Steam_v2.1.0.zip)을 내려받아 새 폴더에 모두 풉니다.
 2. `ClicheX4.exe`를 열고 게임 폴더를 확인한 뒤 **패치 설치**를 누릅니다.
 3. 같은 실행기에서 **모드 실행**을 눌러 플레이합니다.
 
 **Steam판은 매번 전용 실행기의 ‘모드 실행’을 사용하세요.** Steam에서 바로 시작하면 일부 아머·일러스트·한글·효과음 실행 보정이 빠집니다. RXC1.exe 파일 자체는 변경하지 않습니다.
 
-지원하는 게임 빌드와 원본 해시는 설치 안내에서 확인할 수 있습니다. [Steam 설치·복원](docs/INSTALL_STEAM.md) · [Steam 2.0.0 릴리스 노트](https://github.com/MelissaJSM/ClicheX4/releases/tag/v2.0.0)
+지원하는 게임 빌드와 원본 해시는 설치 안내에서 확인할 수 있습니다. [Steam 설치·복원](docs/INSTALL_STEAM.md) · [Steam 2.1.0 릴리스 노트](https://github.com/MelissaJSM/ClicheX4/releases/tag/v2.1.0)
 
 ## 캐릭터 소개
 
@@ -81,8 +91,8 @@ Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 
 
 | 폴더 | 내용 |
 |---|---|
-| [`platforms/steam`](platforms/steam) | Steam 2.0.0 설치·복원·실행기 소스와 실행 보정 설정 |
-| [`assets/steam`](assets/steam) | Steam 2.0.0 소개에 사용한 교체 자산 |
+| [`platforms/steam`](platforms/steam) | Steam 2.1.0 설치·복원·실행기 소스와 실행 보정 설정 |
+| [`assets/steam`](assets/steam) | Steam 2.1.0 소개에 사용한 교체 자산 |
 | [`assets/showcase`](assets/showcase) | 현재 대표 이미지와 네 캐릭터 소개판, 편집 가능한 HTML |
 | [`assets/branding`](assets/branding) | 2026년 11월 10일 공개한 로고와 배너 자료 |
 | [`development`](development) | 제작 과정에서 사용한 포맷 처리·검증 도구와 실행 보정 이력 |
@@ -90,7 +100,7 @@ Steam 2.0.0은 1.0.3 이후의 변경을 한 번에 설치할 수 있는 누적 
 
 [자산 안내](docs/ASSETS.md) · [빌드와 개발 안내](docs/DEVELOPMENT.md) · [구현 구조](docs/ARCHITECTURE.md) · [수정 경험과 검수 기준](docs/PRODUCTION_NOTES.md)
 
-Steam 실행기를 빌드할 때는 2.0.0 ZIP에 든 `patches.zip`을 사용합니다. [빌드와 재현 범위](docs/DEVELOPMENT.md)
+Steam 실행기를 빌드할 때는 2.1.0 ZIP에 든 `patches.zip`을 사용합니다. [빌드와 재현 범위](docs/DEVELOPMENT.md)
 
 ## 버그 제보
 

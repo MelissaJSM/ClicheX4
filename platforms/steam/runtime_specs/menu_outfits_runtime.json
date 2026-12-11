@@ -1,12 +1,12 @@
 {
   "installed_requirements": {
     "nativeDX10/X4/romPC/load.arc": "4e709b6b4c10fb9c8c63bd4afc6ea6068392bd9332bc2b44d802de88132bd0b2",
-    "nativeDX10/X4/romPC/pl00.arc": "a0cb8841230e5350bf3f96cc18cd119f3eb47860017cc6536e6316e25a11e728",
-    "nativeDX10/X4/romPC/pl01.arc": "58616e3076e0067bd5747467abc5944de5f67dedebc667e8305c6292187e0d79",
-    "nativeDX10/X4/romPC/pl02.arc": "eb0f1444b847f4a826a2b415df1193d0606dc51c2fae05e80f00ea77f327bf35",
+    "nativeDX10/X4/romPC/pl00.arc": "38abeb2c83cb5d8fc9d6be83d5b9ed2567e24485b1e8c3f8ed13247fb7d37d6e",
+    "nativeDX10/X4/romPC/pl01.arc": "b01e0e8a3c243b9cec077428e873e0c3a7e7b8b19fdd53c00e7bb30e9c0c9cf9",
+    "nativeDX10/X4/romPC/pl02.arc": "9bafe14aa10d7e0aabf0b3ed0067d03024923b8bc85ca90afb297fe9085c30f8",
     "nativeDX10/X4/romPC/load_eng.arc": "fab1761212c147781c42247735064c4646737e7534910d94fdc9607fe8675c8d",
-    "nativeDX10/X4/romPC/pl00_eng.arc": "ce88f0f254a0eb2b9d6cfabda1fbd9dce308cbefc2492fb8ac1b995a5937d666",
-    "nativeDX10/X4/romPC/pl01_eng.arc": "51cd22d1606f3c62aad87732d0bd0c0779e9c40c9861a2fa59610ad4db356aa7",
-    "nativeDX10/X4/romPC/pl02_eng.arc": "a05524d2caa2b8b85ebfb7f6e58c2821d9c1e17cfbd2dec478f58499c0e47158"
+    "nativeDX10/X4/romPC/pl00_eng.arc": "3316a7be2ed6ce7cd05e68128f86e8718f4ad29e3e5dd575e9e4bc10c4a32622",
+    "nativeDX10/X4/romPC/pl01_eng.arc": "5757d51121dcfcc924fe1d01d183f6041c20afc492d40f5b5a5d893281b513ee",
+    "nativeDX10/X4/romPC/pl02_eng.arc": "f01fcc580b414431f40de4624d0c50b1e63f3010517b9a52ea8746b433f215e2"
   }
 }

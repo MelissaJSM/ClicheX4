@@ -1,0 +1,26 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클리셰X4 · 차지와 검기</title>
+<style>
+*{box-sizing:border-box}body{margin:32px auto;padding:0 18px;max-width:990px;background:#152332;color:#e4edf5;font:16px/1.55 system-ui,sans-serif}
+h1{font-size:24px}label,button{margin:0 12px 10px 0}select,button{font:inherit;background:#263b50;color:inherit;border:1px solid #627b91;border-radius:4px;padding:4px 9px}label{display:inline-block}
+section{display:flex;gap:12px;flex-wrap:wrap}figure{margin:0;max-width:100%}canvas{background:#233447;image-rendering:pixelated;max-width:100%;display:block}figcaption{margin:7px 0;font-weight:bold}p{color:#b8c9d7}
+</style>
+<h1>클리셰X4 차지와 검기</h1>
+<p>__LIVE_LINKS__</p>
+<label>캐릭터 <select id="actor"><option value="shibuki">텐코 시부키</option><option value="nana">하나코 나나</option><option value="shibuki_ultimate">얼티밋 시부키</option><option value="nana_ultimate">얼티밋 나나</option><option value="riko">유즈하 리코</option><option value="rin">아오쿠모 린</option></select></label>
+<label>동작 <select id="action"></select></label>
+<label>속도 <select id="speed"><option value="1">1배</option><option value=".5">½배</option><option value=".25">¼배</option></select></label>
+<label>배율 <select id="zoom"><option>1</option><option selected>2</option><option>3</option></select></label>
+<label><input type="checkbox" id="only">효과만 보기</label>
+<section><figure><figcaption>공개판 2.0.0</figcaption><canvas width="164" height="145"></canvas></figure>
+<figure><figcaption>이번 시험 사본</figcaption><canvas width="164" height="145"></canvas></figure></section>
+<p><button id="play">일시정지</button><button id="step">다음 프레임</button><output id="count"></output></p><p id="note"></p>
+<script>
+const data=__CATALOG__, el=id=>document.getElementById(id), panels=[...document.querySelectorAll('canvas')];
+let frames=[], ticks=[], current=0, running=true, elapsed=0, last=performance.now(), revision=0;
+function draw(){panels.forEach((panel,i)=>{panel.style.width=(164*Number(el('zoom').value))+'px';let c=panel.getContext('2d');c.clearRect(0,0,164,145);if(frames[i]?.complete && frames[i].naturalWidth)c.drawImage(frames[i],current%8*164,Math.floor(current/8)*145,164,145,0,0,164,145)});el('count').value=(current+1)+' / '+ticks.length}
+function selectActor(){const prefix=el('actor').value+'-';el('action').replaceChildren(...Object.keys(data).filter(key=>key.startsWith(prefix)).map(key=>new Option(data[key].label,key)));loadFrames()}
+function loadFrames(){const n=++revision,key=el('action').value;ticks=data[key].ticks;current=0;elapsed=0;frames=['before','after'].map(s=>{let im=new Image();im.onload=()=>{if(revision===n)draw()};im.src='frames/'+key+'-'+s+(el('only').checked?'-fx':'')+'.png';return im});el('note').textContent=key.endsWith('charge')?'차지 입자와 빛무리 14장을 순서대로 표시합니다. 실제 플레이에서는 버튼을 누른 시간에 따라 반복과 섬광 색이 달라집니다.':'두 사본에서 꺼낸 몸과 독립 검기를 게임 동작표의 표시 시간에 맞춰 재생합니다.';draw()}
+function loop(now){if(running && frames.every(i=>i.complete&&i.naturalWidth)){elapsed+=Math.min(100,now-last)*.06*Number(el('speed').value);while(elapsed>=ticks[current]){elapsed-=ticks[current];current=(current+1)%ticks.length}draw()}last=now;requestAnimationFrame(loop)}
+el('actor').onchange=selectActor;el('action').onchange=el('only').onchange=loadFrames;el('zoom').onchange=draw;el('play').onclick=()=>{running=!running;el('play').textContent=running?'일시정지':'재생'};el('step').onclick=()=>{running=false;el('play').textContent='재생';elapsed=0;current=(current+1)%ticks.length;draw()};selectActor();requestAnimationFrame(loop)
+</script></html>

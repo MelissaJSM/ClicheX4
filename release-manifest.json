@@ -1,12 +1,12 @@
 {
-  "snapshot": "2026-12-01",
-  "steam_version": "2.0.0",
-  "steam_release_tag": "v2.0.0",
-  "steam_release_file": "ClicheX4_Steam_v2.0.0.zip",
-  "steam_release_bytes": 63530693,
-  "steam_release_sha256": "66ff23492720ad1d38a5433f6ace734e0bb2fd8db27fcae04750db5b2a23ea1c",
-  "steam_patches_sha256": "d2646be145de3f6b28773f1b1d19e214981be7af2b9feaba658585282b5cca21",
-  "steam_reviewed_sources_sha256": "273ba75498321ef573e212a35d0f202fc93cc4e980bf5542b5c48986654f1a42",
+  "snapshot": "2026-12-11",
+  "steam_version": "2.1.0",
+  "steam_release_tag": "v2.1.0",
+  "steam_release_file": "ClicheX4_Steam_v2.1.0.zip",
+  "steam_release_bytes": 63544561,
+  "steam_release_sha256": "f5a35f339a7763393805e13a7e2043906da71b47be2a6f0093347304bfbdad59",
+  "steam_patches_sha256": "f591a714a382f54a034c8955ca190a35b0fbaae43e2a9930de409593fff0b735",
+  "steam_reviewed_sources_sha256": "7b7267a0ea517f2ddd71d5a45cd3372d7068725116aa8b1d03b61d1bb41f5acc",
   "steam_build": 21253628,
   "steam_exe_sha256": "8c549623ce4f010ee0b3c23b17fe1ea52d3bc2acfcac9be9b0ecf374cfaa6949"
 }

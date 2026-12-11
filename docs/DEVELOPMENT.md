@@ -10,7 +10,7 @@
 
 ## Steam 실행기
 
-`platforms/steam`은 Steam 2.0.0 설치기의 소스입니다. [Steam 2.0.0 릴리스](https://github.com/MelissaJSM/ClicheX4/releases/tag/v2.0.0)의 배포 ZIP 안에서 `patches.zip`을 꺼내 이 폴더에 놓습니다. 실행기는 `release_config.py`에 기록된 해시로 이 패치를 확인합니다.
+`platforms/steam`은 Steam 2.1.0 설치기의 소스입니다. [Steam 2.1.0 릴리스](https://github.com/MelissaJSM/ClicheX4/releases/tag/v2.1.0)의 배포 ZIP 안에서 `patches.zip`을 꺼내 이 폴더에 놓습니다. 실행기는 `release_config.py`에 기록된 해시로 이 패치를 확인합니다.
 
 ```powershell
 cd platforms/steam
